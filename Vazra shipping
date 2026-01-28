@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vazra Shipping Company</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">VAZRA</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Moving Cargo Across the World</h2>
+    <p>Reliable • Fast • Global Shipping Solutions</p>
+    <a href="#contact" class="btn">Get a Quote</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      Vazra Shipping Company is a trusted logistics and shipping service provider,
+      delivering safe, efficient, and timely cargo transportation across the globe.
+    </p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section light">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">🚢 Sea Freight</div>
+      <div class="card">🚚 Inland Transportation</div>
+      <div class="card">📦 Cargo Handling</div>
+      <div class="card">🌍 Import & Export Logistics</div>
+      <div class="card">🧾 Customs Clearance Support</div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section">
+    <h2>Why Choose Vazra</h2>
+    <ul class="why">
+      <li>✔ On-time Delivery</li>
+      <li>✔ Secure Cargo Handling</li>
+      <li>✔ Affordable Pricing</li>
+      <li>✔ 24/7 Professional Support</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section light">
+    <h2>Contact Us</h2>
+    <p>Email: info@vazrashipping.com</p>
+    <p>Phone: +91 XXXXXXXXXX</p>
+    <p>Location: India</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Vazra Shipping Company. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
